@@ -61,8 +61,9 @@ function sharePage(){
 const words = [
   "AI/ML Developer",
   "Programmer",
-  "Creator",
+  "//Creator",
   "Freelancer",
+  "Managing a YouTube channel",
 ];
 
 let wordIndex = 0;
