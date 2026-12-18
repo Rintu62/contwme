@@ -59,13 +59,15 @@ function sharePage(){
 // WORDS
 
 const words = [
-  "AI/ML Developer",
-  "Programmer",
-  "//Creator",
+  "AI/ML Enthusiast",
+  // "Programmer",
+  "DSA C++",
+  "Web Developer",
+  // "Agency Management",
+  // "Digital Marketing",
+  // "YouTube Creator",
   "Freelancer",
-  "Managing a YouTube channel",
 ];
-
 let wordIndex = 0;
 let charIndex = 0;
 

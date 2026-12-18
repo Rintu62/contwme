@@ -1,18 +1,18 @@
 /* style.css */
 
-*{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-   /* font-family: 'Fira Code', monospace; */
-   font-family: 'Source Code Pro', monospace;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Press Start 2P', cursive;
 }
+
 
 body{
   /* background: #37598b; */
   /* background-color: #178582;
   background-color: #BFA181; */
-  background-color: rgb(116, 59, 38);
+  background-color: rgb(235, 235, 235);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -41,18 +41,20 @@ body{
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid #000005;
-   box-shadow: 0 0 20px rgb(255, 0, 0);
+   box-shadow: 0 0 20px rgb(243, 243, 247);
   margin-bottom: 10px;
 }
 
 .profile h1{
-  color: white;
-  font-size: 35px;
+  color: orange;
+  font-size: 30px;
   margin-bottom:10px;
+  font-weight: normal;
 }
 
 .profile h6{
   margin-bottom:10px;
+   font-size: 11px;
 }
 
 .profile p{
@@ -72,7 +74,7 @@ body{
 .link-card{
   /* background: white; */
   
-  padding: 18px 20px;
+  padding: 18px 10px;
   border-radius: 15px;
 
   text-decoration: none;
@@ -80,10 +82,10 @@ body{
 
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 19px;
 
-  font-size: 20px;
-  font-weight: bold;
+  font-size:13px;
+  /* font-weight: bold; */
 
   transition: 0.3s;
 }
@@ -91,7 +93,7 @@ body{
 .link-card:hover{
   transform: scale(1.03);
   background: #a1a0a0;
-  box-shadow: 0px 0px 50px #ff0d00;
+  box-shadow: 0px 0px 50px #0e0d0d;
 }
 
 /* ICON COLORS */
@@ -107,7 +109,7 @@ body{
 }
 
 .fa-instagram{
-  color: #ec296a;
+  color: #db084e;
   font-size: 28px;
 
 }
@@ -165,17 +167,20 @@ body{
 
 /* Mobile Responsive */
 
-@media(max-width:600px){
+@media(max-width:600px) {
 
-  .profile h1{
-    font-size: 28px;
-  }
+    .profile h1 {
+        font-size: 23px;
+        
+    }
 
-  .link-card{
-    font-size: 18px;
-    padding: 16px;
-  }
+    .link-card {
+        font-size: 11px;
+    }
 
+    #changing-text {
+        font-size: 13px;
+    }
 }
 
 /* share button */
@@ -276,13 +281,18 @@ body{
 } */
 
 
-#changing-text{
+/* #changing-text{
   color: #000000;
   font-weight: bold;
   display: inline-block;
   min-width: auto;
+} */
+
+
+#changing-text {
+    color: #000000;
+    font-weight: bold;
+    display: inline-block;
+    font-size: 11px;
 }
-
-
-
 
